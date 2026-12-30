@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GTA Mini World</title>
+    <style>
+        body { margin: 0; overflow: hidden; font-family: sans-serif; }
+        #menu { position: absolute; top: 20px; left: 20px; background: rgba(0,0,0,0.7); padding: 20px; color: white; border-radius: 10px; }
+        button { display: block; width: 100%; padding: 10px; margin: 5px 0; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div id="menu">
+        <h2>Select Vehicle</h2>
+        <button onclick="setVehicle('car')">Drive Car</button>
+        <button onclick="setVehicle('train')">Ride Train</button>
+        <button onclick="setVehicle('plane')">Fly Plane</button>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
